@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Div con CSS</title>
+
+    <style>
+          .fila {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 16px;
+            margin: 40px 0;
+            padding: 0 8px;
+        }
+        .contenedor {
+            max-width: 500px;
+            margin: 40px auto;
+            padding: 30px;
+            background-color: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            font-family: Arial, sans-serif;
+            transition: transform 0.3s ease;
+        }
+        
+        .contenedor:hover {
+            transform: translateY(-5px);
+        }
+
+        .contenedor h2 {
+            color: #1e293b;
+            margin-top: 0;
+        }
+
+        .contenedor p {
+            color: #475569;
+            line-height: 1.6;
+        }
+
+        .boton {
+            display: inline-block;
+            padding: 12px 20px;
+            background-color: #2563eb;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        .boton:hover {
+            background-color: #1d4ed8;
+        }
+    </style>
+</head>
+<body>
+    <main class="filas"> 
+
+        <main class="contenedor">
+        <h2>BIENVENIDO A MI SITIO WEB</h2>
+
+        <p>
+            Este es un contenedor HTML diseñado
+            con CSS. Puedes personalizar sus
+            colores, dimensiones y contenido.
+        </p>
+
+        <a href="#" class="boton">
+            Explorar contenido
+        </a>
+
+    </main>
+
+    <main class="contenedor">
+        <h2>MAQUETACION Y DISEÑO WEB</h2>
+
+        <p>
+            Una maquetación web es la estructura y disposición
+             de los elementos en una página web. Se utiliza para
+              organizar el contenido de manera visualmente
+               atractiva y funcional.
+        </p>
+
+        <a href="#" class="boton">
+            Explorar contenido
+        </a>
+    </main>
+
+    <main class="contenedor">
+        <h2>JORGE VELASQUEZ - 2020 0861 </h2>
+
+        <p>
+            Este es un intento de recordar lo que aprendido .
+        </p>
+
+        <a href="#" class="boton">
+            Explorar contenido
+        </a>
+    </main>
+ 
+</body>
+</html>
