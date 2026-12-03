@@ -1,0 +1,74 @@
+/* El relleno y el borde no agrandan las cajas */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  background-color: #f1f5f9;
+  color: #1e293b;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+header {
+  max-width: 1100px;
+  margin: 0 auto 20px;
+  padding: 20px;
+  background-color: #1e3a5f;
+  color: white;
+  text-align: center;
+  border-radius: 12px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+/* Teléfono móvil (menos de 768 px): 1 columna */
+.cuadricula {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.tarjeta {
+  padding: 24px 12px;
+  background-color: white;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: 0.3s;
+}
+
+/* Efecto al pasar el cursor */
+.tarjeta:hover {
+  background-color: #2563eb;
+  color: white;
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+footer {
+  margin-top: 30px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+/* Tableta (desde 768 px): 2 columnas */
+@media (min-width: 768px) {
+  .cuadricula {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Computadora (desde 1024 px): 4 columnas */
+@media (min-width: 1024px) {
+  .cuadricula {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
